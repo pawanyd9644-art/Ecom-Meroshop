@@ -30,6 +30,7 @@ export default function HomeHero() {
       getAllBanners()
     }
   }, [])
+  
   return (
     <>
       <section className="max-w-7xl mx-auto flex">

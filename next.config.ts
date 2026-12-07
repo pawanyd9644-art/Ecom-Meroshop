@@ -5,6 +5,11 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
       {
+        protocol: "https",
+        hostname: "localhost",
+        port: "9005",
+      },
+      {
         hostname: "img.lazcdn.com",
       },
       {
